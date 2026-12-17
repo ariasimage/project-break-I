@@ -43,7 +43,7 @@
   width: 2.75rem;
   height: 2.75rem;
   background: rgba(30, 30, 30, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid #fff;
   border-radius: 12px;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -71,7 +71,7 @@
   text-align: center;
   padding: 1.5rem 2rem;
   background: rgba(30, 30, 30, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid #fff;
   border-radius: 16px;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
