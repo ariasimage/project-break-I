@@ -43,3 +43,56 @@ const renderLinks = () => {
     listEl.appendChild(item);
   });
 };
+
+// Devuelve true si la URL está bien escrita: empieza por https://, no tiene espacios etc
+const isValidUrl = (url) => {
+  if (!url.startsWith('https://')) {
+    return false;
+  }
+
+  // Se queda con el dominio: quita 'https://' y corta en la primera '/'
+  const domain = url.replace('https://', '').split('/')[0];
+
+  if (url.includes(' ')) {
+    return false;
+  }
+  if (!domain.includes('.')) {
+    return false;
+  }
+  if (domain.startsWith('.') || domain.endsWith('.')) {
+    return false;
+  }
+  return true;
+};
+
+// Validación y ejecución del formulario
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  const url = urlInput.value.trim(); // Borra espacios vacíos
+  const name = nameInput.value.trim(); // Borra espacios vacíos
+  if (name === '') {
+    errorEl.textContent = 'Escribe un nombre para el link';
+    return;
+  }
+
+  if (url === '') {
+    errorEl.textContent = 'Escribe la URL del link';
+    return;
+  }
+
+  if (!isValidUrl(url)) {
+    errorEl.textContent =
+      'Escribe una URL válida que empiece por https:// (ej: https://google.com)';
+    return;
+  }
+
+  errorEl.textContent = ''; // Borra mensaje de error
+  links.push({ name, url }); // Añade el link al array
+  saveLinks(); // guarda
+  renderLinks(); // pinta
+  form.reset(); // resetea formulario
+  nameInput.focus(); //pone cursor en el nombre
+});
+
+renderLinks();

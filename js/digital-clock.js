@@ -3,13 +3,12 @@ const timeEl = document.getElementById('time');
 const dateEl = document.getElementById('date');
 const phraseEl = document.getElementById('phrase');
 
-// Recibe un número y, si tiene una sola cifra, le añade un 0 delante
+// Recibe un número y si tiene una sola cifra, le pone un 0 delante
 const addZero = (n) => (n < 10 ? '0' + n : n);
 
 // Recibe horas y minutos y devuelve la frase del tramo horario que corresponde
 const getPhrase = (hours, minutes) => {
-  // Se pasa todo a minutos desde medianoche para comparar los tramos con un solo número
-  const total = hours * 60 + minutes;
+  const total = hours * 60 + minutes; // Se pasa todo a minutos desde medianoche
 
   // Va primero porque es el único tramo que cruza la medianoche (22:01-00:00)
   if (total === 0 || total > 1320) {
@@ -39,7 +38,7 @@ const getPhrase = (hours, minutes) => {
   return 'Esto ya son horas extras, ... piensa en parar pronto';
 };
 
-// Obtiene la hora actual y pinta en la página la hora, la fecha y la frase
+// Obtiene la hora actual y la pinta
 const updateClock = () => {
   const now = new Date();
   const hours = now.getHours();
