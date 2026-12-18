@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Links de interés</title>
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/links.css" />
+  </head>
+  <body class="page">
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a class="nav__link" href="./index.html" aria-label="Inicio">
+            <img class="nav__icon" src="./assets/img/home.svg" alt="" />
+          </a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="./digital-clock.html" aria-label="Reloj">
+            <img class="nav__icon" src="./assets/img/clock.svg" alt="" />
+          </a>
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link nav__link--active"
+            href="./links.html"
+            aria-label="Links"
+            aria-current="page"
+          >
+            <img class="nav__icon" src="./assets/img/link.svg" alt="" />
+          </a>
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="./password-generator.html"
+            aria-label="Generador de contraseñas"
+          >
+            <img class="nav__icon" src="./assets/img/password.svg" alt="" />
+          </a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="./weather.html" aria-label="El tiempo">
+            <img class="nav__icon" src="./assets/img/weather.svg" alt="" />
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="widget links">
+      <h1 class="links__title">Tus links de interés</h1>
+
+      <form class="links__form" id="links-form" novalidate>
+        <label class="links__label" for="link-name">Nombre del link</label>
+        <input
+          class="links__input"
+          type="text"
+          id="link-name"
+          placeholder="Ej: The Bridge"
+        />
+        <label class="links__label" for="link-url">URL</label>
+        <input
+          class="links__input"
+          type="url"
+          id="link-url"
+          placeholder="https://..."
+        />
+        <button class="links__button" type="submit">Añadir link</button>
+      </form>
+
+      <p class="links__error" id="links-error"></p>
+
+      <ul class="links__list" id="links-list"></ul>
+    </main>
+
+    <script src="./js/background.js"></script>
+    <script src="./js/links.js"></script>
+  </body>
+</html>

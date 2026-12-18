@@ -1,0 +1,133 @@
+.links {
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.links__title {
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.links__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.links__label {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.links__input {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.links__input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.links__input:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.links__button {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #1e1e2f;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.links__button:hover,
+.links__button:focus-visible {
+  background: #fff;
+}
+
+.links__error {
+  min-height: 1.25rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #ff8a80;
+}
+
+.links__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  list-style: none;
+}
+
+.links__item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.links__item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.links__link {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  overflow: hidden;
+  color: #fff;
+  font-size: 1rem;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.links__link:focus-visible {
+  outline: 1px solid #fff;
+  border-radius: 10px;
+}
+
+.links__delete {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-right: 0.4rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: #fff;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.links__delete:hover,
+.links__delete:focus-visible {
+  background: rgba(255, 138, 128, 0.3);
+}
+
+@media (min-width: 768px) {
+  .links {
+    width: 32rem;
+    padding: 2rem 2.5rem;
+  }
+
+  .links__title {
+    font-size: 1.75rem;
+  }
+}
